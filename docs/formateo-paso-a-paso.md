@@ -11,6 +11,9 @@ Guía práctica para formatear e instalar Windows desde cero sin perder nada imp
 - [ ] **Archivos importantes**: documentos, fotos, videos, proyectos de código, partidas guardadas, configuraciones de juegos.
 - [ ] **Marcadores y contraseñas del navegador**: activa la sincronización de Chrome/Brave o exporta los favoritos a un HTML (`chrome://bookmarks` → menú → Exportar).
 - [ ] **Licencias y cuentas**: clave de Windows, cuentas de juegos (Steam, Epic, Riot…), suscripciones. Si Windows vino preinstalado, la licencia digital suele quedar vinculada al equipo o a tu cuenta Microsoft.
+- [ ] **WoW Forever**: backup de addons e interfaz con `.\scripts\backup-wow.ps1` (ver [docs/wow.md](wow.md)).
+- [ ] **Perfiles de audio**: Astro A50 y Dolby Access ya están copiados en [`configs/audio`](../configs/audio/README.md).
+- [ ] **Configuración de VLC**: copiada en [`configs/vlc`](../configs/vlc/README.md).
 - [ ] **Drivers que podrías necesitar sin internet**: red Wi-Fi/Ethernet de la placa madre y GPU (guárdalos en el USB o en otra partición).
 - [ ] **Lista de programas que realmente usas**: revisa el [README](../README.md) y quita lo que no uses.
 - [ ] **Verifica que el equipo funciona** antes de borrar: guarda los datos en un disco externo o en la nube y, si puedes, desconecta discos secundarios durante la instalación.
@@ -24,16 +27,10 @@ Guía práctica para formatear e instalar Windows desde cero sin perder nada imp
 
 Necesitas un pendrive de **8 GB o más** (se borra todo su contenido).
 
-| Opción | Cuándo usarla | Enlace |
-|---|---|---|
-| **Media Creation Tool** de Microsoft | Lo más simple y oficial: descarga Windows 11 y crea el USB en un solo paso. | [microsoft.com/software-download/windows11](https://www.microsoft.com/software-download/windows11) |
-| **ISO + Rufus** | Si prefieres descargar la ISO aparte, crear el USB desde otro equipo o personalizar la instalación. | [rufus.ie](https://rufus.ie/) |
+Usa la **Media Creation Tool** de Microsoft: descarga Windows 11 y crea el USB booteable en un solo paso.
 
-Pasos con Rufus:
-
-1. Descarga la ISO desde la página oficial de Microsoft.
-2. Abre Rufus, selecciona el pendrive y la ISO.
-3. Inicia el proceso y espera a que termine.
+- Descarga oficial: [microsoft.com/software-download/windows11](https://www.microsoft.com/software-download/windows11)
+- Si prefieres trabajar con la ISO, también puedes descargarla desde esa misma página y crear el USB con la herramienta que prefieras.
 
 ---
 
@@ -65,28 +62,32 @@ Pasos con Rufus:
 
 ---
 
-## 5. Instalar programas
+## 5. Instalar programas y restaurar configuración
 
-### Opción automática
+### Selector interactivo
 
 Desde PowerShell, en la carpeta del repo:
 
 ```powershell
-.\scripts\install.ps1                 # menú interactivo
-.\scripts\install.ps1 -Grupo Todo      # instala todo
+.\scripts\install.ps1          # abre el menú con casillas
+.\scripts\install.ps1 -Lista   # ver la lista numerada
 ```
 
-### Opción manual
+Marca solo lo que quieras y pulsa `Enter`. Opciones útiles dentro del selector:
 
-Instala lo que necesites desde las tablas del [README](../README.md). Recuerda que **NVIDIA App** no está en winget y se descarga desde su web.
+- **VLC: restaurar mi configuración** → aplica tus filtros y ajustes de calidad de VLC.
+- **Astro Command Center** + **Astro: restaurar perfiles A50** → instala la app y copia tus 5 perfiles `.astroeq`.
+- **Dolby Access** → instala la app; tus perfiles Custom se sincronizan desde la nube (copia extra en `configs/audio/dolby/perfiles.json`).
+- **Bun** + **opencode** → instala Bun y luego opencode con `bun install -g --trust @opencode/cli`.
 
-Después configura:
+### Después de instalar
 
 - [ ] Navegador: inicia sesión para recuperar marcadores, extensiones y contraseñas.
-- [ ] Terminal: [guía de Oh My Posh](programacion.md#terminal-bonita-oh-my-posh).
+- [ ] VLC: ciérralo y ábrelo de nuevo si restauraste su configuración.
 - [ ] Discord + Vencord (si los usas).
 - [ ] Launchers y juegos (Steam, Epic, Battle.net, LoL, Roblox…).
-- [ ] Copias de seguridad automáticas (OneDrive, Google Drive o disco externo).
+- [ ] **WoW Forever**: si vas a restaurar addons, hazlo con el juego cerrado (`.\scripts\backup-wow.ps1 -Restaurar <zip>`); CurseForge y Modrinth se instalan desde el selector.
+- [ ] Copias de seguridad automáticas (Google Drive, OneDrive o disco externo).
 
 ---
 
@@ -102,6 +103,7 @@ Después configura:
 - [ ] Windows Update al día y drivers instalados.
 - [ ] Programas instalados y funcionando.
 - [ ] Navegador sincronizado y extensiones configuradas.
+- [ ] Configuración restaurada: VLC, perfiles Astro A50, perfiles Dolby, addons y UI de WoW Forever.
 - [ ] Activación de Windows correcta (con tu licencia legítima).
 - [ ] Copias de seguridad activadas.
 - [ ] Antivirus: Windows Defender es suficiente; evita suites gratuitas sospechosas.

@@ -1,0 +1,301 @@
+{
+  "_nota": "Perfiles de ecualizacion de Dolby Access extraidos de Settings\\settings.dat. Copia de seguridad para re-crear los ajustes Custom si no se restauran desde la nube.",
+  "_origen": "%LOCALAPPDATA%\\Packages\\DolbyLaboratories.DolbyAccess_rz1tebttyb220\\Settings\\settings.dat",
+  "_fecha": "2027-01-01",
+  "conjuntos": [
+    {
+      "conjunto": 1,
+      "perfiles": {
+        "Custom1": {
+          "CustomEqualizerSettings": {
+            "CustomGainRange": 192.0,
+            "_dap20Gains": [
+              64,
+              -16,
+              -56,
+              -56,
+              0,
+              -13,
+              -27,
+              -40,
+              -42,
+              -44,
+              -48,
+              -43,
+              -38,
+              -32,
+              -30,
+              -27,
+              -24,
+              -17,
+              -8,
+              11
+            ],
+            "_user10Gains": [
+              64,
+              -16,
+              -56,
+              -56,
+              0,
+              -40,
+              -48,
+              -32,
+              -24,
+              -8
+            ]
+          },
+          "IsSurroundVirtualizerEnabled": false,
+          "IsDialogueEnhancerEnabled": false,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Custom1"
+        },
+        "Custom2": {
+          "CustomEqualizerSettings": {
+            "CustomGainRange": 192.0,
+            "_dap20Gains": [
+              72,
+              0,
+              -32,
+              -32,
+              0,
+              -8,
+              -16,
+              -24,
+              -24,
+              -24,
+              -24,
+              -19,
+              -14,
+              -8,
+              -8,
+              -8,
+              -8,
+              7,
+              24,
+              62
+            ],
+            "_user10Gains": [
+              72,
+              0,
+              -32,
+              -32,
+              0,
+              -24,
+              -24,
+              -8,
+              -8,
+              24
+            ]
+          },
+          "IsSurroundVirtualizerEnabled": false,
+          "IsDialogueEnhancerEnabled": false,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Custom2"
+        },
+        "Custom3": {
+          "CustomEqualizerSettings": {
+            "CustomGainRange": 192.0,
+            "_dap20Gains": [
+              24,
+              -24,
+              -48,
+              -40,
+              0,
+              -5,
+              -11,
+              -16,
+              -10,
+              -3,
+              8,
+              13,
+              18,
+              24,
+              14,
+              1,
+              -16,
+              -5,
+              8,
+              37
+            ],
+            "_user10Gains": [
+              24,
+              -24,
+              -48,
+              -40,
+              0,
+              -16,
+              8,
+              24,
+              -16,
+              8
+            ]
+          },
+          "IsSurroundVirtualizerEnabled": false,
+          "IsDialogueEnhancerEnabled": false,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Custom3"
+        },
+        "Game": {
+          "IntelligentEqualizerType": "Off",
+          "IsPerformanceMode": true,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Game"
+        },
+        "Movie": {
+          "IntelligentEqualizerType": "Off",
+          "Type": "Movie"
+        },
+        "Voice": {
+          "Type": "Voice"
+        }
+      }
+    },
+    {
+      "conjunto": 2,
+      "perfiles": {
+        "Custom1": {
+          "CustomEqualizerSettings": {
+            "CustomGainRange": 192.0,
+            "_dap20Gains": [
+              64,
+              -16,
+              -56,
+              -56,
+              0,
+              -13,
+              -27,
+              -40,
+              -42,
+              -44,
+              -48,
+              -43,
+              -38,
+              -32,
+              -30,
+              -27,
+              -24,
+              -17,
+              -8,
+              11
+            ],
+            "_user10Gains": [
+              64,
+              -16,
+              -56,
+              -56,
+              0,
+              -40,
+              -48,
+              -32,
+              -24,
+              -8
+            ]
+          },
+          "IsSurroundVirtualizerEnabled": true,
+          "IsDialogueEnhancerEnabled": false,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Custom1"
+        },
+        "Custom2": {
+          "CustomEqualizerSettings": {
+            "CustomGainRange": 192.0,
+            "_dap20Gains": [
+              72,
+              0,
+              -32,
+              -32,
+              0,
+              -8,
+              -16,
+              -24,
+              -24,
+              -24,
+              -24,
+              -19,
+              -14,
+              -8,
+              -8,
+              -8,
+              -8,
+              7,
+              24,
+              62
+            ],
+            "_user10Gains": [
+              72,
+              0,
+              -32,
+              -32,
+              0,
+              -24,
+              -24,
+              -8,
+              -8,
+              24
+            ]
+          },
+          "IsSurroundVirtualizerEnabled": true,
+          "IsDialogueEnhancerEnabled": false,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Custom2"
+        },
+        "Custom3": {
+          "CustomEqualizerSettings": {
+            "CustomGainRange": 192.0,
+            "_dap20Gains": [
+              24,
+              -24,
+              -48,
+              -40,
+              0,
+              -5,
+              -11,
+              -16,
+              -10,
+              -3,
+              8,
+              13,
+              18,
+              24,
+              18,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            "_user10Gains": [
+              24,
+              -24,
+              -48,
+              -40,
+              0,
+              -16,
+              8,
+              24,
+              0,
+              0
+            ]
+          },
+          "IsSurroundVirtualizerEnabled": false,
+          "IsDialogueEnhancerEnabled": false,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Custom3"
+        },
+        "Game": {
+          "IntelligentEqualizerType": "Off",
+          "IsPerformanceMode": true,
+          "IsVolumeLevelerEnabled": false,
+          "Type": "Game"
+        },
+        "Movie": {
+          "IntelligentEqualizerType": "Off",
+          "Type": "Movie"
+        },
+        "Voice": {
+          "Type": "Voice"
+        }
+      }
+    }
+  ]
+}

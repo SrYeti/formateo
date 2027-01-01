@@ -1,0 +1,18 @@
+﻿[General]
+Name=A50 MOD KIT
+
+[Eq_Bands]
+Eq_Band_1=-5
+Eq_Band_2=-7
+Eq_Band_3=5
+Eq_Band_4=-7
+Eq_Band_5=5
+Eq_Freq_Band_1=200
+Eq_Freq_Band_2=325
+Eq_Freq_Band_3=2753
+Eq_Freq_Band_4=6691
+Eq_Freq_Band_5=11002
+Eq_Bandwidth_2=1,7
+Eq_Bandwidth_3=2
+Eq_Bandwidth_4=0,5
+
