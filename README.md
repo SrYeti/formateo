@@ -1,8 +1,8 @@
 # 🖥️ Formateo — Programas, utilidades y guías
 
-Lista curada de programas y utilidades para dejar un PC con **Windows** listo después de formatear, más recursos de **programación** y herramientas web. Está armada a partir de mis marcadores de Chrome y Brave, y sirve como checklist reutilizable en cada formateo.
+Lista curada de programas y utilidades para dejar un PC con **Windows** listo después de formatear, más recursos de **programación**. Está armada a partir de mis marcadores de Chrome y Brave, y sirve como checklist reutilizable en cada formateo.
 
-**Ir a:** [Selector interactivo](#-selector-interactivo-estilo-winutil) · [Programas](#-programas) · [WoW Forever y backups](#-wow-forever-y-backups) · [Utilidades web](#-utilidades-web) · [Guía de formateo](docs/formateo-paso-a-paso.md) · [Programación](docs/programacion.md) · [WoW Forever](docs/wow.md)
+**Ir a:** [Selector interactivo](#-selector-interactivo-estilo-winutil) · [Programas](#-programas) · [WoW Forever y backups](#-wow-forever-y-backups) · [Guía de formateo](docs/formateo-paso-a-paso.md) · [Programación](docs/programacion.md) · [WoW Forever](docs/wow.md)
 
 ---
 
@@ -122,21 +122,6 @@ Todo lo de **World of Warcraft: Forever** (`_forever_`) está en **[docs/wow.md]
 
 ---
 
-## 🌐 Utilidades web
-
-Herramientas online para el día a día: compresión de imágenes, audio, red, hardware, productividad y más. Lista completa en [docs/utilidades.md](docs/utilidades.md).
-
-| Utilidad | Para qué sirve |
-|---|---|
-| [Squoosh](https://squoosh.app/) | Comprimir y convertir imágenes en el navegador. |
-| [Excalidraw](https://excalidraw.com/) | Pizarra para diagramas y esquemas. |
-| [cobalt](https://cobalt.tools/) | Descargar audio/video de redes sociales. |
-| [Speedtest](https://www.speedtest.net/es) / [Fast.com](https://fast.com/es) | Medir la velocidad de la conexión. |
-| [SoloTodo](https://www.solotodo.cl/) / [PCPartPicker](https://pcpartpicker.com/) | Precios en Chile y compatibilidad de componentes. |
-| [SteamDB](https://steamdb.info/) | Precios, descuentos y datos de Steam. |
-
----
-
 ## 🧹 Guía de formateo
 
 Checklist y pasos completos (respaldo, USB booteable, instalación, drivers y configuración) en **[docs/formateo-paso-a-paso.md](docs/formateo-paso-a-paso.md)**.
@@ -168,7 +153,6 @@ formateo/
 ├── docs/
 │   ├── formateo-paso-a-paso.md    # Guía y checklist de formateo
 │   ├── programacion.md            # Herramientas y recursos de desarrollo
-│   ├── utilidades.md              # Utilidades web y extras por categoría
 │   └── wow.md                     # WoW Forever: backup de addons e interfaz
 └── scripts/
     ├── install.ps1                # Selector interactivo estilo WinUtil
@@ -177,6 +161,6 @@ formateo/
 
 ## 📝 Origen y criterios
 
-- Base: carpetas **Formateo**, **Programacion** y **Cosas** de los marcadores de Chrome/Brave.
-- Se excluyeron enlaces personales (tarjetas, perfiles, router, cuentas), carpetas de ocio (`Juegos`, `Fome`, `Video`, `Perfiles`) y enlaces de activación no oficial o de descarga de contenido con derechos de autor.
+- Base: carpetas **Formateo** y **Programacion** de los marcadores de Chrome/Brave.
+- Se excluyeron las utilidades web (carpeta `Cosas`: se conservan en los marcadores del navegador), enlaces personales (tarjetas, perfiles, router, cuentas), carpetas de ocio (`Juegos`, `Fome`, `Video`, `Perfiles`) y enlaces de activación no oficial o de descarga de contenido con derechos de autor.
 - Los enlaces de descarga apuntan a las páginas oficiales de cada programa.
